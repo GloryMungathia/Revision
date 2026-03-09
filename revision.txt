@@ -1,5 +1,4 @@
-Hello Jescica
-introduction,
-mkdir blablabla
-cd blablabla
-git init 
+Dubai
+German
+India
+Netherlands
