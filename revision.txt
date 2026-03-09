@@ -1,6 +1,7 @@
-Hello Jescica
-introduction,
-mkdir blablabla
-cd blablabla
-git init 
-touch- to create a file in the folder
+Cups
+Bowls
+Plates
+Spoons
+Chairs
+Stools
+Tables
