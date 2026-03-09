@@ -1,5 +1,7 @@
-Hello Jescica
-introduction,
-mkdir blablabla
-cd blablabla
-git init 
+Cups
+Bowls
+Plates
+Spoons
+Chairs
+Stools
+Tables
